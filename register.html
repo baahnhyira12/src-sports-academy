@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - SRC Sports Academy</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">SRC Academy</h1>
+
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index1.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="newactivities.html">New Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="booking.html" class="btn">Book Now</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="register-hero">
+        <h2>Register with SRC Sports Academy</h2>
+        <p>Join us and start your journey today</p>
+      </section>
+
+      <!-- FORM -->
+      <section class="form-section">
+        <form
+          action="mailto:youremail@example.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            minlength="6"
+          />
+
+          <label for="sport">Select Sport</label>
+          <select id="sport" name="sport" required>
+            <option value="">--Choose a sport--</option>
+            <option>Football</option>
+            <option>Rugby</option>
+            <option>Ballet</option>
+            <option>Table Tennis</option>
+            <option>Handball</option>
+            <option>Gymnastics</option>
+            <option>Wrestling</option>
+            <option>Taekwondo</option>
+            <option>Judo</option>
+            <option>Volleyball</option>
+          </select>
+
+          <!-- NEWSLETTER -->
+          <label>
+            <input type="checkbox" name="subscribe" />
+            Subscribe to newsletter
+          </label>
+
+          <!-- CAPTCHA -->
+          <label for="captcha">What is 3 + 4?</label>
+          <input type="text" id="captcha" required />
+
+          <button type="submit" class="btn">Register</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 SRC Sports Academy</p>
+    </footer>
+  </body>
+</html>

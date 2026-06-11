@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Online - SRC Sports Academy</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">SRC Academy</h1>
+
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index1.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="newactivities.html">New Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="booking.html" class="btn">Book Now</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="booking-hero">
+        <h2>Book a Training Session</h2>
+        <p>Reserve your spot in any of our sports programs</p>
+      </section>
+
+      <!-- BOOKING FORM -->
+      <section class="form-section">
+        <form
+          action="mailto:yourrealemail@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="sport">Select Sport/Event</label>
+          <select id="sport" name="sport" required>
+            <option value="">--Choose--</option>
+            <option>Football</option>
+            <option>Rugby</option>
+            <option>Wrestling</option>
+            <option>Taekwondo</option>
+            <option>Judo</option>
+            <option>Volleyball</option>
+          </select>
+
+          <label for="date">Select Date</label>
+          <input type="date" id="date" name="date" required />
+
+          <label for="message">Additional Message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+
+          <!-- CAPTCHA -->
+          <label for="captcha">What is 5 + 2?</label>
+          <input type="text" id="captcha" required />
+
+          <button type="submit" class="btn">Submit Booking</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 SRC Sports Academy</p>
+    </footer>
+  </body>
+</html>

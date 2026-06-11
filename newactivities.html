@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Activities - SRC Sports Academy</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">SRC Academy</h1>
+
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index1.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="newactivities.html">New Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="booking.html" class="btn">Book Now</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="new-hero">
+        <h2>New Sports Activities</h2>
+        <p>Explore our latest additions to the academy</p>
+      </section>
+
+      <!-- NEW SPORTS -->
+      <section class="sports-grid">
+        <div class="sport-card">
+          <img src="wrestling.jpg" alt="Wrestling training" />
+          <h3>Wrestling</h3>
+          <p>Strength, discipline, and combat techniques.</p>
+        </div>
+
+        <div class="sport-card">
+          <img src="taekwando.png" alt="Taekwondo training" />
+          <h3>Taekwondo</h3>
+          <p>Martial arts focused on agility and self-defense.</p>
+        </div>
+
+        <div class="sport-card">
+          <img src="Judo.jpg" alt="Judo training" />
+          <h3>Judo</h3>
+          <p>Technique-based martial art emphasizing balance.</p>
+        </div>
+
+        <div class="sport-card">
+          <img src="volleyball.jpg" alt="Volleyball game" />
+          <h3>Volleyball</h3>
+          <p>Team sport that builds coordination and teamwork.</p>
+        </div>
+      </section>
+
+      <!-- Q&A SECTION -->
+      <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="question">
+          <h3 onclick="toggleAnswer(this)">Do I need experience?</h3>
+          <p class="answer">
+            No, beginners are welcome in all sports programs.
+          </p>
+        </div>
+
+        <div class="question">
+          <h3 onclick="toggleAnswer(this)">What equipment is required?</h3>
+          <p class="answer">Basic equipment will be provided by the academy.</p>
+        </div>
+
+        <div class="question">
+          <h3 onclick="toggleAnswer(this)">How do I register?</h3>
+          <p class="answer">You can register through our registration page.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 SRC Sports Academy</p>
+    </footer>
+  </body>
+</html>
